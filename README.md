@@ -45,15 +45,6 @@ Salesforce CRM · Java backend · low-level C/POSIX · Android
 
 ---
 
-### 📌 Selected Projects
-
-- **Salesforce CRM for Animal Shelters** — Apex + LWC, REST integration, Jest & CI/CD
-- **Investment Portfolio Optimizer** — Keras/TensorFlow transformer on market data
-- **POSIX Logging Library & Cron-like Scheduler** — C/C++, signals, IPC, threads
-- **Android Apps (Kotlin)** — MVVM, Compose, Room, Hilt, Retrofit, WorkManager
-
----
-
 ### 📊 GitHub Stats
 
 ![Stats](https://github-readme-stats.vercel.app/api?username=B1ona4y&show_icons=true&theme=tokyonight&hide_border=true)

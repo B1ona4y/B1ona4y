@@ -57,4 +57,4 @@ Salesforce CRM · Java backend · low-level C/POSIX · Android
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/yevhen-oleinichenko-67619a350)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:eu.oleynich@gmail.com)
 
-🌐 English B2 · Polish B2 · Ukrainian C1 · Russian C1
+🌐 English B2 · Polish B2 · Ukrainian Fluent · Russian Fluent
